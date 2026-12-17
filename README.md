@@ -1,6 +1,6 @@
 # Smart Delegate App
 
-![Smart Delegate App](https://osamazayed.com/images/portfolio-15.webp)
+![Smart Delegate App](https://v2.osamazayed.com/images/portfolio-15.webp)
 
 ## Welcome
 
